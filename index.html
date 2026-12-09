@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>草莓視頻 — 精彩短劇 盡在草莓</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <a href="#home" class="brand-logo" data-route="home" aria-label="草莓視頻首頁">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="sbGrad" x1="4" y1="6" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FF2E54" />
+                  <stop offset="55%" stop-color="#FF4769" />
+                  <stop offset="100%" stop-color="#FF7A59" />
+                </linearGradient>
+              </defs>
+              <!-- Rounded play-triangle / strawberry silhouette -->
+              <path d="M10.2 6.8C11.4 5.2 13.7 4.7 15.6 5.6L29.6 12.6C32.4 14 32.4 18 29.6 19.4L15.6 26.4C13.7 27.3 11.4 26.8 10.2 25.2C8.4 22.8 7.5 19.5 7.5 16C7.5 12.5 8.4 9.2 10.2 6.8Z" fill="url(#sbGrad)" transform="translate(1, 2)" />
+              <!-- Fresh strawberry leaf crown -->
+              <path d="M11.5 7.2C10.4 4.8 12.2 2.8 14.5 4.2C15.8 2.4 18.2 2.6 18.8 4.8C20.5 3.6 22.4 5.1 21.1 7.1C18.5 8.3 14.2 8.4 11.5 7.2Z" fill="#34D399" />
+              <!-- Inner white play icon -->
+              <path d="M15.2 13.4L22.5 17.6C23.1 17.95 23.1 18.85 22.5 19.2L15.2 23.4C14.6 23.75 13.85 23.32 13.85 22.62V14.18C13.85 13.48 14.6 13.05 15.2 13.4Z" fill="#FFFFFF" />
+            </svg>
+          </span>
+          <span class="brand-text">草莓視頻</span>
+        </a>
+
+        <nav class="main-nav" aria-label="主導覽">
+          <a href="#home" class="nav-link active" data-route="home">首頁</a>
+          <a href="#category" class="nav-link" data-route="category">分類</a>
+          <a href="#community" class="nav-link" data-route="community">社區</a>
+          <a href="#rank" class="nav-link" data-route="rank">榜單</a>
+          <div class="nav-download-wrap">
+            <a href="#download" class="nav-link" id="nav-download-trigger">下載</a>
+            <div class="download-popover" role="dialog" aria-label="下載草莓視頻 App">
+              <div class="popover-brand">
+                <span class="brand-mark small" aria-hidden="true">
+                  <svg viewBox="0 0 36 36" fill="none"><path d="M10.2 6.8C11.4 5.2 13.7 4.7 15.6 5.6L29.6 12.6C32.4 14 32.4 18 29.6 19.4L15.6 26.4C13.7 27.3 11.4 26.8 10.2 25.2C8.4 22.8 7.5 19.5 7.5 16C7.5 12.5 8.4 9.2 10.2 6.8Z" fill="#FF2E54" transform="translate(1, 2)"/><path d="M11.5 7.2C10.4 4.8 12.2 2.8 14.5 4.2C15.8 2.4 18.2 2.6 18.8 4.8C20.5 3.6 22.4 5.1 21.1 7.1C18.5 8.3 14.2 8.4 11.5 7.2Z" fill="#34D399"/><path d="M15.2 13.4L22.5 17.6C23.1 17.95 23.1 18.85 22.5 19.2L15.2 23.4C14.6 23.75 13.85 23.32 13.85 22.62V14.18C13.85 13.48 14.6 13.05 15.2 13.4Z" fill="#FFF"/></svg>
+                </span>
+                <span>草莓視頻</span>
+              </div>
+              <div class="qr-box" id="popover-qr"></div>
+              <p class="qr-title">掃碼下載安裝「草莓視頻 App」</p>
+              <p class="qr-sub">海量熱門短劇・短視頻，高清免費看全集！</p>
+            </div>
+          </div>
+        </nav>
+      </div>
+
+      <div class="header-right">
+        <form class="search-form" id="header-search-form" role="search">
+          <input
+            type="search"
+            id="header-search-input"
+            class="search-input"
+            placeholder="搜尋短劇、短視頻或演員"
+            aria-label="搜尋短劇、短視頻或演員"
+            autocomplete="off"
+          />
+          <button type="submit" class="search-submit" aria-label="搜尋">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="M20 20L16.2 16.2" stroke-linecap="round"></path>
+            </svg>
+          </button>
+        </form>
+
+        <div class="auth-actions" id="auth-actions">
+          <button type="button" class="auth-btn" id="open-login-btn">登入</button>
+          <button type="button" class="auth-btn" id="open-register-btn">註冊</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Dynamic Content Mount -->
+  <main id="app-main" class="app-main"></main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="#home" data-route="home">關於草莓視頻</a>
+        <span>|</span>
+        <a href="#category" data-route="category">短劇片庫</a>
+        <span>|</span>
+        <a href="#rank" data-route="rank">官方熱榜</a>
+        <span>|</span>
+        <a href="#community" data-route="community">創作者合作</a>
+        <span>|</span>
+        <a href="#terms" class="footer-modal-trigger" data-info="privacy">用戶協議與隱私政策</a>
+      </div>
+      <p class="footer-meta">
+        草莓視頻數位娛樂有限公司 &nbsp;|&nbsp; 創意短劇・精品微劇・豎屏短視頻互動平台
+      </p>
+      <p class="footer-meta">
+        內容合作與版權聯繫：partner@strawberryvideo.example &nbsp;|&nbsp; 違規舉報專線：service@strawberryvideo.example
+      </p>
+      <p class="footer-meta">© 2026 草莓視頻 Strawberry Video. All Rights Reserved.</p>
+      <div class="footer-brand">
+        <span class="footer-logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <path d="M10.2 6.8C11.4 5.2 13.7 4.7 15.6 5.6L29.6 12.6C32.4 14 32.4 18 29.6 19.4L15.6 26.4C13.7 27.3 11.4 26.8 10.2 25.2C8.4 22.8 7.5 19.5 7.5 16C7.5 12.5 8.4 9.2 10.2 6.8Z" fill="#5E5E66" transform="translate(1, 2)" />
+            <path d="M15.2 13.4L22.5 17.6C23.1 17.95 23.1 18.85 22.5 19.2L15.2 23.4C14.6 23.75 13.85 23.32 13.85 22.62V14.18C13.85 13.48 14.6 13.05 15.2 13.4Z" fill="#111114" />
+          </svg>
+        </span>
+        <span>草莓視頻</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Download App Modal -->
+  <div class="modal-backdrop" id="download-modal" hidden>
+    <div class="modal-card download-modal-card" role="dialog" aria-modal="true" aria-labelledby="download-modal-title">
+      <button type="button" class="modal-close" data-close-modal aria-label="關閉">×</button>
+      <div class="popover-brand large">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none"><path d="M10.2 6.8C11.4 5.2 13.7 4.7 15.6 5.6L29.6 12.6C32.4 14 32.4 18 29.6 19.4L15.6 26.4C13.7 27.3 11.4 26.8 10.2 25.2C8.4 22.8 7.5 19.5 7.5 16C7.5 12.5 8.4 9.2 10.2 6.8Z" fill="#FF2E54" transform="translate(1, 2)"/><path d="M11.5 7.2C10.4 4.8 12.2 2.8 14.5 4.2C15.8 2.4 18.2 2.6 18.8 4.8C20.5 3.6 22.4 5.1 21.1 7.1C18.5 8.3 14.2 8.4 11.5 7.2Z" fill="#34D399"/><path d="M15.2 13.4L22.5 17.6C23.1 17.95 23.1 18.85 22.5 19.2L15.2 23.4C14.6 23.75 13.85 23.32 13.85 22.62V14.18C13.85 13.48 14.6 13.05 15.2 13.4Z" fill="#FFF"/></svg>
+        </span>
+        <span id="download-modal-title">草莓視頻</span>
+      </div>
+      <div class="qr-box large" id="modal-qr"></div>
+      <p class="qr-title">掃碼下載安裝「草莓視頻 App」</p>
+      <p class="qr-sub">支援 iOS / Android，海量短劇・短視頻暢看無阻</p>
+      <div class="download-os-row">
+        <span class="os-pill">iOS 15.0+</span>
+        <span class="os-pill">Android 10.0+</span>
+        <span class="os-pill">1080P 高清直出</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Login / Register Modal -->
+  <div class="modal-backdrop" id="login-modal" hidden>
+    <div class="modal-card login-modal-card" role="dialog" aria-modal="true" aria-labelledby="login-modal-title">
+      <button type="button" class="modal-close" data-close-modal aria-label="關閉">×</button>
+      <div class="login-grid">
+        <div class="login-left">
+          <h2 id="login-modal-title">登入發現更多精彩內容</h2>
+          <p class="login-tab-label">手機驗證碼登入 / 註冊</p>
+          <form id="login-form" class="login-form">
+            <div class="input-group">
+              <select class="country-select" aria-label="國碼">
+                <option value="+886">+886</option>
+                <option value="+86">+86</option>
+                <option value="+852">+852</option>
+              </select>
+              <input type="tel" id="login-phone" placeholder="請輸入手機號碼" required />
+            </div>
+            <div class="input-group code-group">
+              <input type="text" id="login-code" placeholder="請輸入驗證碼（體驗可輸 1234）" required />
+              <button type="button" class="send-code-btn" id="send-code-btn">獲取驗證碼</button>
+            </div>
+            <p class="login-agreement">登入即代表同意 <span>用戶協議</span> 與 <span>隱私政策</span>，未註冊手機將自動建立帳號</p>
+            <button type="submit" class="primary-pill-btn full-width">登入 / 註冊</button>
+            <button type="button" class="quick-demo-login" id="quick-demo-login">一鍵體驗會員登入（解鎖全集播放）</button>
+          </form>
+        </div>
+        <div class="login-right">
+          <h3>掃碼登入</h3>
+          <div class="qr-box medium" id="login-qr"></div>
+          <p class="qr-hint">使用 <strong>草莓視頻 App</strong><br />在「我的」右上角掃一掃快速登入</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
